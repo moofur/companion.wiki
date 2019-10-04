@@ -2,7 +2,7 @@ Installing Companion from the source code can be done in 2 different ways. You c
 * Download a packaged [Release](https://github.com/bitfocus/companion/releases) and compile from that, or
 * Clone the repository and select a specific branch to compile
 
-Installation from Release
+### Installation from Release
 Go to https://github.com/bitfocus/companion/releases and download the release of your choice.
 
 Installation from GitHub Clone
